@@ -1,0 +1,20 @@
+{
+  "name": "datadog_serverless_compat",
+  "package": "datadog-serverless-compat",
+  "version": "1.0.0",
+  "title": "مكتبة datadog_serverless_compat — مكتبة datadog_serverless_compat للغة APL للغة APL",
+  "description": "مكتبة datadog_serverless_compat للغة APL. كلمات عربية للغة APL تلف حزمة datadog_serverless_compat.",
+  "entry": "datadog_serverless_compat_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datadog-serverless-compat"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datadog_serverless_compat"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datadog_serverless_compat"
+}
